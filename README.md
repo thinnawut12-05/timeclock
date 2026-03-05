@@ -43,22 +43,7 @@ define('DB_NAME', 'timeclock_db');
 
 ---
 
-## โครงสร้างไฟล์
-```
-timeclock/
-├── index.php           ← หน้าลงเวลา (พนักงาน)
-├── admin.php           ← หน้า Admin Dashboard
-├── css/
-│   └── style.css       ← CSS ทั้งหมด
-├── php/
-│   ├── config.php      ← ตั้งค่า Database
-│   ├── admin_login.php ← Login Admin
-│   ├── logout.php      ← Logout
-│   ├── clock_action.php← เข้า/ออกงาน
-│   ├── employee_action.php ← จัดการพนักงาน
-│   └── get_report.php  ← รายงาน
-└── sql/
-    └── timeclock.sql   ← Database Schema
+
 ```
 
 ## ฟีเจอร์
